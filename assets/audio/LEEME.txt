@@ -1,0 +1,3 @@
+Archivos de audio opcionales:
+1. musica-ambiental.mp3 -> Música navideña de fondo al presionar el botón "Música suave" (si no colocas ninguno, la web genera automáticamente una melodía suave tipo caja musical).
+2. dia22.mp3 -> Tu nota de voz o lectura especial para el Día 22.

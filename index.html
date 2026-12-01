@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#0F172A" />
+  <title>24 Días Contigo, Mayhory · Calendario de Adviento</title>
+  <meta name="description" content="Un calendario de adviento en forma de árbol de Navidad hecho con amor para Mayhory Terraza." />
+
+  <!-- Tipografías editoriales -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Lienzos ambientales: nieve y confeti -->
+  <canvas id="snow-canvas" aria-hidden="true"></canvas>
+  <canvas id="confetti-canvas" aria-hidden="true"></canvas>
+
+  <!-- Barra superior minimalista mobile-first -->
+  <header class="top-bar">
+    <div class="top-bar__brand">
+      <span class="star-ornament" aria-hidden="true">✦</span>
+      <span id="brand-edition">Para Mayhory · Dic</span>
+    </div>
+
+    <div class="top-bar__actions">
+      <button
+        id="music-toggle"
+        class="icon-pill-btn"
+        type="button"
+        aria-pressed="false"
+        aria-label="Activar o pausar música del día"
+        title="Música del día"
+      >
+        <svg class="music-note-svg" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M9 18V5l12-2v13" />
+          <circle cx="6" cy="18" r="3" />
+          <circle cx="18" cy="16" r="3" />
+        </svg>
+        <span class="sound-bars" aria-hidden="true">
+          <i></i><i></i><i></i>
+        </span>
+      </button>
+
+      <a href="#baul-recuerdos" class="pill-btn pill-btn--ghost" id="chest-shortcut">
+        <span>Baúl</span>
+        <span class="pill-badge" id="opened-count-badge">0/24</span>
+      </a>
+    </div>
+  </header>
+
+  <main class="page-wrapper">
+    <!-- HERO SECTION -->
+    <section class="hero" aria-labelledby="hero-title">
+      <p class="hero__eyebrow" id="hero-eyebrow">Para Mayhory Terraza</p>
+      <h1 class="hero__title" id="hero-title">24 días contigo</h1>
+      <div class="editorial-divider" aria-hidden="true">
+        <span></span>
+        <em>✦</em>
+        <span></span>
+      </div>
+      <p class="hero__subtitle" id="hero-subtitle">
+        Cada regalo de este árbol guarda una carta, una cita, un vale o un recuerdo pensado especialmente para ti rumbo a Navidad.
+      </p>
+
+      <!-- Contador regresivo hacia Navidad -->
+      <div class="countdown-box" aria-live="polite">
+        <p class="countdown-box__label" id="countdown-label">Faltan para Navidad</p>
+        <div class="countdown-grid" id="countdown-grid">
+          <div class="countdown-item">
+            <span class="countdown-item__num" id="cd-days">00</span>
+            <span class="countdown-item__unit">Días</span>
+          </div>
+          <span class="countdown-sep" aria-hidden="true">:</span>
+          <div class="countdown-item">
+            <span class="countdown-item__num" id="cd-hours">00</span>
+            <span class="countdown-item__unit">Horas</span>
+          </div>
+          <span class="countdown-sep" aria-hidden="true">:</span>
+          <div class="countdown-item">
+            <span class="countdown-item__num" id="cd-minutes">00</span>
+            <span class="countdown-item__unit">Min</span>
+          </div>
+          <span class="countdown-sep" aria-hidden="true">:</span>
+          <div class="countdown-item">
+            <span class="countdown-item__num" id="cd-seconds">00</span>
+            <span class="countdown-item__unit">Seg</span>
+          </div>
+        </div>
+        <p class="countdown-box__celebration hidden" id="countdown-celebration">
+          ✨ ¡Feliz Navidad, Mayhory! Todos los regalos del árbol están abiertos para ti ✨
+        </p>
+      </div>
+    </section>
+
+    <!-- ÁRBOL DE ADVIENTO DE 24 REGALOS -->
+    <section class="calendar-section" aria-label="Árbol de Adviento de 24 días">
+      <div class="calendar-toolbar">
+        <div class="calendar-status">
+          <span class="status-dot" id="today-status-dot" aria-hidden="true"></span>
+          <span id="today-status-text">Cargando fecha...</span>
+        </div>
+      </div>
+
+      <!-- Contenedor del Árbol de Navidad -->
+      <div class="tree-stage">
+        <!-- Silueta decorativa suave del pino navideño -->
+        <svg class="tree-backdrop-svg" viewBox="0 0 600 760" preserveAspectRatio="none" aria-hidden="true">
+          <defs>
+            <linearGradient id="pineGlow" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#1A3B2E" stop-opacity="0.58" />
+              <stop offset="55%" stop-color="#112A21" stop-opacity="0.65" />
+              <stop offset="100%" stop-color="#0B1914" stop-opacity="0.35" />
+            </linearGradient>
+            <radialGradient id="starAura" cx="50%" cy="6%" r="28%">
+              <stop offset="0%" stop-color="#D4AF37" stop-opacity="0.34" />
+              <stop offset="100%" stop-color="#D4AF37" stop-opacity="0" />
+            </radialGradient>
+          </defs>
+          <rect width="600" height="760" fill="url(#starAura)" />
+          <!-- Copa superior e inferior del pino -->
+          <path
+            d="M300 46 L465 340 L395 340 L555 628 L45 628 L205 340 L135 340 Z"
+            fill="url(#pineGlow)"
+            stroke="rgba(212,175,55,0.22)"
+            stroke-width="1.5"
+            stroke-linejoin="round"
+          />
+          <!-- Guirnaldas doradas suaves -->
+          <path d="M225 185 Q300 225 375 185" fill="none" stroke="rgba(212,175,55,0.24)" stroke-width="1.5" stroke-dasharray="4 6" />
+          <path d="M165 335 Q300 390 435 335" fill="none" stroke="rgba(212,175,55,0.24)" stroke-width="1.5" stroke-dasharray="4 6" />
+          <path d="M105 510 Q300 570 495 510" fill="none" stroke="rgba(212,175,55,0.24)" stroke-width="1.5" stroke-dasharray="4 6" />
+          <!-- Tronco -->
+          <rect x="242" y="628" width="116" height="96" rx="14" fill="rgba(96,55,34,0.34)" stroke="rgba(212,175,55,0.2)" stroke-width="1.2" />
+        </svg>
+
+        <!-- Estrella en la punta del árbol -->
+        <div class="tree-star" aria-hidden="true">
+          <svg viewBox="0 0 64 64" width="44" height="44" fill="none">
+            <path
+              d="M32 4 L39.2 21.8 L58.4 23.2 L43.6 35.6 L48.3 54.4 L32 44.2 L15.7 54.4 L20.4 35.6 L5.6 23.2 L24.8 21.8 Z"
+              fill="#E5C96B"
+              stroke="#FFF6D6"
+              stroke-width="1.8"
+              stroke-linejoin="round"
+            />
+          </svg>
+        </div>
+
+        <!-- Filas del árbol (1 + 2 + 3 + 4 + 3 + 4 + 5 + 2 = 24 regalos) -->
+        <div class="advent-tree" id="advent-grid" role="list"></div>
+
+        <!-- Base navideña debajo del árbol -->
+        <div class="tree-base-snow" aria-hidden="true">
+          <span>✦</span>
+          <small>Toca el regalo disponible de hoy para abrirlo</small>
+          <span>✦</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- BAÚL DE RECUERDOS -->
+    <section class="chest-section" id="baul-recuerdos" aria-labelledby="chest-title">
+      <div class="chest-header">
+        <div>
+          <p class="section-eyebrow">Colección de diciembre</p>
+          <h2 class="section-title" id="chest-title">Nuestro Baúl de Recuerdos</h2>
+        </div>
+
+        <div class="chest-stats">
+          <div class="progress-meta">
+            <span id="chest-progress-text">0 de 24 regalos abiertos</span>
+            <span id="chest-vouchers-text">0 vales canjeados</span>
+          </div>
+          <div class="progress-track" role="progressbar" aria-valuemin="0" aria-valuemax="24" aria-valuenow="0" id="chest-progress-bar">
+            <div class="progress-fill" id="chest-progress-fill"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="chest-filters" role="tablist" aria-label="Filtrar recuerdos">
+        <button type="button" class="filter-chip is-active" data-filter="all" role="tab" aria-selected="true">
+          Todos
+        </button>
+        <button type="button" class="filter-chip" data-filter="vales" role="tab" aria-selected="false">
+          Vales y Citas
+        </button>
+        <button type="button" class="filter-chip" data-filter="recuerdos" role="tab" aria-selected="false">
+          Cartas y Detalles
+        </button>
+      </div>
+
+      <div class="chest-grid" id="chest-grid"></div>
+      <div class="chest-empty" id="chest-empty">
+        <div class="chest-empty__icon" aria-hidden="true">✧</div>
+        <p class="chest-empty__title">Tu baúl aún está esperando su primer recuerdo</p>
+        <p class="chest-empty__text">
+          Cada regalo del árbol que abras se guardará aquí para que puedas volver a leer cartas, escuchar audios o canjear tus vales cuando quieras.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <p class="site-footer__note">
+      Hecho con todo mi cariño para Mayhory Terraza
+      <button
+        type="button"
+        id="secret-preview-trigger"
+        class="secret-star"
+        title="✦"
+        aria-label="Estrella decorativa"
+      >✦</button>
+    </p>
+  </footer>
+
+  <!-- MODAL DE SORPRESA DEL DÍA -->
+  <div class="modal-backdrop hidden" id="day-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-card" role="document">
+      <button type="button" class="modal-close" id="modal-close" aria-label="Cerrar ventana">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+          <path d="M18 6L6 18M6 6l12 12" />
+        </svg>
+      </button>
+
+      <div class="modal-header">
+        <div class="modal-meta">
+          <span class="modal-day-pill" id="modal-day-pill">Día 1</span>
+          <span class="modal-type-tag" id="modal-type-tag">Carta</span>
+        </div>
+        <h2 class="modal-title" id="modal-title">Título del día</h2>
+        <p class="modal-date" id="modal-date">1 de diciembre</p>
+      </div>
+
+      <div class="modal-body" id="modal-body">
+        <!-- Contenido dinámico del día -->
+      </div>
+
+      <div class="modal-footer">
+        <button type="button" class="modal-nav-btn" id="modal-prev-btn">
+          ← Anterior
+        </button>
+        <span class="modal-footer-ornament" aria-hidden="true">✦</span>
+        <button type="button" class="modal-nav-btn" id="modal-next-btn">
+          Siguiente →
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- TOAST DE NOTIFICACIONES -->
+  <div class="toast-container" id="toast-container" aria-live="polite"></div>
+
+  <!-- BARRA OCULTA DE MODO VISTA PREVIA (SOLO ACTIVA CON ?preview=true O 5 CLICS EN LA ESTRELLA DEL FOOTER) -->
+  <aside class="preview-bar hidden" id="preview-bar" aria-label="Controles de vista previa del creador">
+    <div class="preview-bar__group">
+      <span class="preview-badge">Vista Previa</span>
+      <label class="preview-select-wrap">
+        <span>Fecha:</span>
+        <select id="preview-day-select">
+          <option value="all">Todos (24/24)</option>
+          <option value="0">Antes de dic</option>
+          <option value="1">1 dic</option>
+          <option value="6">6 dic</option>
+          <option value="9">9 dic</option>
+          <option value="12">12 dic</option>
+          <option value="15">15 dic</option>
+          <option value="22">22 dic</option>
+          <option value="24">24 dic</option>
+        </select>
+      </label>
+    </div>
+    <div class="preview-bar__group">
+      <button type="button" class="preview-btn" id="preview-open-all">Abrir todos</button>
+      <button type="button" class="preview-btn preview-btn--danger" id="preview-reset">Reiniciar</button>
+      <button type="button" class="preview-btn" id="preview-exit">Salir</button>
+    </div>
+  </aside>
+
+  <!-- Audio ambiental por día (si configuras un MP3 en data/dias.js) -->
+  <audio id="ambient-audio-el" loop preload="none"></audio>
+
+  <script src="data/dias.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

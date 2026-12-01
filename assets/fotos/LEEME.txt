@@ -1,0 +1,4 @@
+Coloca aquí tu foto especial para el Día 6 con el nombre:
+dia6.jpg
+
+Si prefieres otro nombre o formato (por ejemplo .png o .webp), actualiza la ruta en data/dias.js (campo foto.src del Día 6).

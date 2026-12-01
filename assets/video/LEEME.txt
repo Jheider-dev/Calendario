@@ -1,0 +1,4 @@
+Coloca aquí tu video corto para el Día 16 con el nombre:
+dia16.mp4
+
+También puedes usar un enlace externo (YouTube oculto o Google Drive) editando el campo video.enlaceExterno en data/dias.js.
