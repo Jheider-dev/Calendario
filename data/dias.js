@@ -32,15 +32,15 @@ window.CALENDARIO_CONFIG = {
  * por ejemplo: archivo: "assets/audio/canciones/dia1.mp3"
  */
 window.CANCIONES_POR_DIA = {
-  1:  { titulo: "Noche de Paz", archivo: "" },
-  2:  { titulo: "Jingle Bells", archivo: "" },
-  3:  { titulo: "We Wish You a Merry Christmas", archivo: "" },
-  4:  { titulo: "Campana sobre Campana", archivo: "" },
-  5:  { titulo: "Abeto de Navidad (O Tannenbaum)", archivo: "" },
-  6:  { titulo: "Deck the Halls", archivo: "" },
-  7:  { titulo: "Joy to the World", archivo: "" },
-  8:  { titulo: "Adeste Fideles", archivo: "" },
-  9:  { titulo: "El Tamborilero", archivo: "" },
+  1: { titulo: "Noche de Paz", archivo: "" },
+  2: { titulo: "Jingle Bells", archivo: "" },
+  3: { titulo: "We Wish You a Merry Christmas", archivo: "" },
+  4: { titulo: "Campana sobre Campana", archivo: "" },
+  5: { titulo: "Abeto de Navidad (O Tannenbaum)", archivo: "" },
+  6: { titulo: "Deck the Halls", archivo: "" },
+  7: { titulo: "Joy to the World", archivo: "" },
+  8: { titulo: "Adeste Fideles", archivo: "" },
+  9: { titulo: "El Tamborilero", archivo: "" },
   10: { titulo: "Los Peces en el Río", archivo: "" },
   11: { titulo: "Hark! The Herald Angels Sing", archivo: "" },
   12: { titulo: "Mi Burrito Sabanero", archivo: "" },
@@ -67,12 +67,12 @@ window.DIAS_ADVIENTO = [
     titulo: "Carta de bienvenida",
     resumen: "El motivo de esta página y lo que significa cerrar el año juntos.",
     parrafos: [
-      "Quise empezar diciembre de una manera distinta: creando un pequeño rincón hecho solo para ti. Desde hoy y hasta el 24, cada mañana podrás abrir una puerta nueva y descubrir un detalle, una cita o un recuerdo pensado con cariño.",
+      "Quiero empezar diciembre de una manera bonita: creando un pequeño espacio hecho solo para ti. Desde hoy y hasta el 24, cada mañana podrás abrir una puerta nueva y descubrir un detalle, una cita o un recuerdo pensado con cariño.",
       "Cerrar este año contigo es una de las cosas más bonitas que me llevo. Gracias por tu risa, por tu paciencia, por las conversaciones largas y por hacer que los días simples se sientan especiales.",
-      "No hace falta correr ni adelantarse: disfrutemos cada día de este mes poquito a poco, juntos."
+      "No hay porque correr o adelantarse, disfrutemos cada día de este mes poquito a poco, juntos."
     ],
     cita: "«Veinticuatro pequeños motivos para recordarte lo feliz que me hace compartir la vida contigo.»",
-    firma: "Bienvenida a nuestro diciembre ♥"
+    firma: "Bienvenida a nuestro diciembre, mi vida ♥"
   },
   {
     dia: 2,
