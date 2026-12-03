@@ -80,39 +80,37 @@ window.DIAS_ADVIENTO = [
     categoria: "vale",
     formato: "vale",
     esVale: true,
-    titulo: "Vale por un desayuno o café juntos",
-    resumen: "Invitación a algo calentito o a llevarte tu desayuno favorito.",
+    titulo: "Vale por un desayuno",
+    resumen: "Invitación a llevarte tu desayuno favorito.",
     parrafos: [
-      "Las mañanas contigo siempre empiezan mejor. Hoy te toca elegir: salimos por un café calentito y algo rico, o te llevo tu desayuno favorito directo para consentirte sin apuros."
+      "Las mañanas contigo siempre empiezan mejor. Por eso, te llevo tu desayuno favorito directo para consentirte sin apuros."
     ],
     vale: {
       codigo: "VALE-02",
-      titulo: "Desayuno especial o cita de café",
+      titulo: "Desayuno especial",
       detalle: "Incluye tu bebida favorita, algo dulce o salado a elección y cero prisas para conversar.",
-      validez: "Válido cualquier mañana o tarde que tú elijas"
+      validez: "Válido cualquier mañana"
     }
   },
   {
     dia: 3,
-    tipo: "Digital / Música",
+    tipo: "Música",
     categoria: "recuerdo",
     formato: "playlist",
-    titulo: "Playlist personalizada",
+    titulo: "Al escuchar, te pienso",
     resumen: "Canciones dedicadas que me recuerdan a nosotros.",
     parrafos: [
-      "Armé una pequeña selección de canciones que me hacen pensar en ti, en nuestros paseos y en la calma bonita que siento cuando estamos juntos. Ponla mientras estudias, descansas o cuando quieras sentir un abrazo a distancia."
+      "Canciones que al escuchar, proyectan tu imagen en mi mente de la forma mas bonita posible, y que mejor, que hoy podamos cantarla los dos juntos a toda voz, tan alto como el amor que existe entre nosotros."
     ],
     playlist: {
-      nombre: "24 Días Contigo · Nuestra Banda Sonora",
-      plataforma: "Spotify / YouTube",
+      nombre: "24 Días Contigo · Nuestras canciones",
+      plataforma: "Spotify",
       // Reemplaza este enlace con tu playlist real de Spotify o YouTube
-      url: "https://open.spotify.com/",
-      textoBoton: "Abrir playlist dedicada",
+      url: "https://open.spotify.com/playlist/4s8SDnkS57Np8u5Aozajxj?si=iQSvkMEtQnOcGbmTd9QtCw&utm_source=copy-link&pi=ywYXDqPjStCHt&sci=spotify%3Acard-config%3A5SdCPWIMx7xVd7gRBBaS26",
+      textoBoton: "Descubrir las canciones",
       canciones: [
-        { titulo: "Canción 1 · La que me recuerda tu sonrisa", artista: "Edita en data/dias.js" },
-        { titulo: "Canción 2 · Para nuestros paseos de tarde", artista: "Edita en data/dias.js" },
-        { titulo: "Canción 3 · La de bailar en la cocina", artista: "Edita en data/dias.js" },
-        { titulo: "Canción 4 · Para cerrar el año abrazados", artista: "Edita en data/dias.js" }
+        { titulo: "Canción 1 · Un deseo concedido", artista: "<3" },
+        { titulo: "Canción 2 · Un canto al amor", artista: "<3" },
       ]
     }
   },
@@ -121,13 +119,13 @@ window.DIAS_ADVIENTO = [
     tipo: "Regalo pequeño",
     categoria: "recuerdo",
     formato: "regalo",
-    titulo: "Tu dulce o chocolate favorito",
-    resumen: "Un detalle dulce entregado en persona o escondido para ti.",
+    titulo: "Tu dulce favorito",
+    resumen: "Un detalle dulce escondido para ti.",
     parrafos: [
       "Hoy la sorpresa no está solo en la pantalla: hay algo dulce esperándote en el mundo real. Porque nadie merece quedarse sin su antojo favorito en diciembre."
     ],
     pistaFisica:
-      "Revisa tu bolso/mochila hoy… o mírame con cara de «¿dónde está mi chocolate?» cuando nos veamos."
+      "Revisa nuestro cuadro, al costado estará tu regalo y mi sentir"
   },
   {
     dia: 5,
