@@ -129,37 +129,37 @@ window.DIAS_ADVIENTO = [
   },
   {
     dia: 5,
-    tipo: "Cita (Casa)",
+    tipo: "Cita en casa",
     categoria: "vale",
     formato: "vale",
     esVale: true,
     titulo: "Noche de películas navideñas",
-    resumen: "Tú eliges la película; yo me encargo de los snacks y las mantas.",
+    resumen: "Tú eliges la película; yo me encargo del resto.",
     parrafos: [
-      "Plan oficial de invierno/diciembre en casa: luces suaves, mantas cómodas, snacks ricos y maratón de la película navideña (o clásica) que tú elijas sin derecho a quejas."
+      "Plan oficial de diciembre en casa: luces suaves, mantas cómodas, y maratón de la película navideña que tú elijas sin derecho a quejas."
     ],
     vale: {
       codigo: "VALE-05",
       titulo: "Noche de cine navideño en casa",
-      detalle: "Tú eliges la película (o las películas), yo preparo la canchita, los snacks y el mejor sitio en el sillón.",
+      detalle: "Tú eliges la película, yo preparo la canchita, y la maxima comodidad para ti.",
       validez: "Válido cualquier noche de diciembre"
     }
   },
   {
     dia: 6,
-    tipo: "Digital / Recuerdo",
+    tipo: "Recuerdo",
     categoria: "recuerdo",
     formato: "foto",
-    titulo: "Foto especial + historia",
+    titulo: "Foto especial",
     resumen: "Un momento nuestro guardado con lo que sentía ese día.",
     foto: {
       // Coloca tu foto en assets/fotos/dia6.jpg (si no existe aún, se muestra una ilustración cálida)
-      src: "assets/fotos/dia6.jpg",
+      src: "assets/fotos/dia6.jpeg",
       pie: "Uno de mis momentos favoritos contigo ✨"
     },
     parrafos: [
-      "Cada vez que veo esta foto vuelvo exactamente a ese instante. Me acuerdo de cómo me sentía ese día: tranquilo, afortunado y con una sonrisa que no me cabía en la cara.",
-      "Es increíble cómo una sola imagen puede guardar tanta calidez. Gracias por regalarme recuerdos que siempre voy a querer mirar de nuevo."
+      "Ver esta foto me hace recordar lo que somos, que a pesar de tantos problemas por mas graves que parezcan, podemos seguir juntos con una sonrisa, esa resiliencia que sale de nosotros, es aquello que nos mantiene vivos y es la fiel representación de nosotros y el amor que existe.",
+      "Es increíble cómo una sola imagen puede guardar tanto. Gracias por regalarme recuerdos que siempre voy a querer mirar de nuevo."
     ]
   },
   {
