@@ -61,7 +61,7 @@ window.CANCIONES_POR_DIA = {
 window.DIAS_ADVIENTO = [
   {
     dia: 1,
-    tipo: "Digital / Carta",
+    tipo: "Carta",
     categoria: "recuerdo",
     formato: "carta",
     titulo: "Carta de bienvenida",
@@ -164,37 +164,37 @@ window.DIAS_ADVIENTO = [
   },
   {
     dia: 7,
-    tipo: "Vale / Servicio",
+    tipo: "Vale",
     categoria: "vale",
     formato: "vale",
     esVale: true,
-    titulo: "Vale por un masaje de 20 minutos",
-    resumen: "Sin apuros, música suave y ambiente totalmente relajado.",
+    titulo: "Vale «Tú mandas hoy»",
+    resumen: "Comodín VIP: tú decides el plan completo de la tarde.",
     parrafos: [
-      "Para esos días cansados en los que solo quieres desconectarte un rato. Este vale es 100% real, sin relojes apurados y con dedicación completa para consentirte."
+      "Al ser el septimo día, llegó el comodín dorado del calendario. El día que decidas usarlo, tú tienes el control total: adónde vamos, qué comemos, qué música suena y a qué ritmo nos movemos."
     ],
     vale: {
-      codigo: "VALE-07",
-      titulo: "Masaje relajante de 20 minutos",
-      detalle: "Espalda, hombros o cuello con música tranquila y cero distracciones. Garantía de relajación.",
-      validez: "Canjeable cuando más lo necesites"
+      codigo: "VALE-VIP-07",
+      titulo: "Comodín oficial: «Tú mandas hoy»",
+      detalle: "Decides el plan completo de la tarde sin objeciones. Mi único trabajo es disfrutar contigo y consentirte.",
+      validez: "Pase VIP sin fecha de caducidad"
     }
   },
   {
     dia: 8,
-    tipo: "Cita (Salida)",
+    tipo: "Cita",
     categoria: "vale",
     formato: "vale",
     esVale: true,
     titulo: "Tarde de paseo y fotos",
-    resumen: "Caminata por una zona iluminada, plaza o mirador.",
+    resumen: "Caminata por donde tu desees.",
     parrafos: [
-      "Me encanta caminar contigo sin prisa, ver las luces navideñas encenderse al atardecer y tomarnos fotos espontáneas que luego vamos a atesorar."
+      "Pese a que no me agrada mucho caminar, hacerlo contigo mientras hablemos de todo y nada, seguro que valdra la pena, mientras tu seas mi compañia, podemos ir a donde tu quieras."
     ],
     vale: {
       codigo: "VALE-08",
-      titulo: "Paseo al atardecer + sesión de fotos",
-      detalle: "Caminata por un lugar bonito o iluminado, fotos juntos (y tuyas como fotógrafo oficial) y algo rico al paso.",
+      titulo: "Paseo al atardecer",
+      detalle: "Caminata por un lugar bonito y algo rico al paso.",
       validez: "Válido cualquier tarde libre"
     }
   },
