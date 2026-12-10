@@ -232,7 +232,7 @@ window.DIAS_ADVIENTO = [
       {
         pregunta: "Si tuviéramos que elegir un antojo de emergencia, ¿qué nunca falla?",
         opciones: [
-          "Algo dulce / postre rico compartido",
+          "Algun postre rico compartido",
           "Agua tibia sin azúcar",
           "Una ensalada de lechuga sola"
         ],
@@ -256,17 +256,17 @@ window.DIAS_ADVIENTO = [
     tipo: "Regalo pequeño",
     categoria: "recuerdo",
     formato: "regalo",
-    titulo: "Media navideña o accesorio",
-    resumen: "Algo abrigador o útil para acompañarte en tu día a día.",
+    titulo: "Un regalo del corazon",
+    resumen: "Algo para acompañarte en tu día a día.",
     parrafos: [
-      "Ya vamos por el día 10 y quise darte algo pequeño que puedas usar y llevar contigo. Cada vez que te lo pongas, acuérdate de que alguien piensa en ti con muchísimo cariño."
+      "Ya vamos por el día 10 y quise darte algo con lo cual, cada vez que lo veas, puedas sentir un pedacito de amor y recordar lo mucho que te quiero."
     ],
     pistaFisica:
-      "¡Detalle físico desbloqueado! Hoy te entrego un pequeño accesorio abrigador para esta temporada."
+      "¡Detalle desbloqueado! Hoy te entrego un pequeño recuerdo."
   },
   {
     dia: 11,
-    tipo: "Cita (Comida)",
+    tipo: "Comida",
     categoria: "vale",
     formato: "vale",
     esVale: true,
